@@ -1,6 +1,6 @@
 # Cổ Chân Nhân Online
 
-Bản đang thử nghiệm.
+Bản đang thử nghiệm 0.1.1.
 
 ## Tải game
 
