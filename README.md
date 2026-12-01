@@ -4,8 +4,8 @@ Bản đang thử nghiệm 0.1.1.
 
 ## Tải game
 
-- [Tải cho Windows](https://github.com/YueCode2001/CoChanNhan-Updates/releases/latest/download/cochannhan-windows.zip)
-- [Tải cho Android](https://github.com/YueCode2001/CoChanNhan-Updates/releases/latest/download/cochannhan.apk)
+- [Tải cho Windows](https://github.com/YueCode2001/CoChanNhan-Updates/releases/latest/download/nhantotruyen-windows.zip)
+- [Tải cho Android](https://github.com/YueCode2001/CoChanNhan-Updates/releases/latest/download/nhantotruyen.apk)
 
 ## Cài trên Windows
 
